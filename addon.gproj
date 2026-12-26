@@ -1,0 +1,83 @@
+GameProject {
+ ID "CasualtyInspectPlus"
+ GUID "6B37DC3E0F92A0B0"
+ TITLE "Casualty Inspect Plus (ACE Medical)"
+ Dependencies {
+  "58D0FB3206B6F859" "65AD7D4F994EA327"
+ }
+ Configurations {
+  GameProjectConfig PC {
+   WidgetManagerSettings WidgetManagerSettings "{AC4BE58770485E02}" {
+    StringTables {
+     StringTableDefinition "{6B6655D241A7894C}" {
+      StringTableSource "{6B8745D6AB19032B}Language/CasualtyInspectPlus_localization.st"
+      Languages {
+       LanguageDefinition "{6B208FC1D4E8A63F}" {
+        Code "cs_cz"
+        StringTableRuntime "{6BFAA9E1FC3D1937}Language/CasualtyInspectPlus_localization.cs_cz.conf"
+       }
+       LanguageDefinition "{6BA796F43D8A106F}" {
+        Code "de_de"
+        StringTableRuntime "{6BFEF8F68CF40890}Language/CasualtyInspectPlus_localization.de_de.conf"
+       }
+       LanguageDefinition "{6B7285EF3D493532}" {
+        Code "en_us"
+        StringTableRuntime "{6B49B113B71FACF9}Language/CasualtyInspectPlus_localization.en_us.conf"
+       }
+       LanguageDefinition "{6BDC62EFA4CF887D}" {
+        Code "es_es"
+        StringTableRuntime "{6B276861410235C7}Language/CasualtyInspectPlus_localization.es_es.conf"
+       }
+       LanguageDefinition "{6B8D005A4BDD670B}" {
+        Code "fr_fr"
+        StringTableRuntime "{6BF9D77DF707BFF8}Language/CasualtyInspectPlus_localization.fr_fr.conf"
+       }
+       LanguageDefinition "{6B712F013D089881}" {
+        Code "it_it"
+        StringTableRuntime "{6BDBA638043DFA98}Language/CasualtyInspectPlus_localization.it_it.conf"
+       }
+       LanguageDefinition "{6B3625DCBAACD748}" {
+        Code "ja_jp"
+        StringTableRuntime "{6BF4E1CA1D6AB7D4}Language/CasualtyInspectPlus_localization.ja_jp.conf"
+       }
+       LanguageDefinition "{6BD643AA0D8C55C4}" {
+        Code "ko_kr"
+        StringTableRuntime "{6B4960BDB8469C39}Language/CasualtyInspectPlus_localization.ko_kr.conf"
+       }
+       LanguageDefinition "{6BA1D5097F2ECCB8}" {
+        Code "pl_pl"
+        StringTableRuntime "{6B64782660367F79}Language/CasualtyInspectPlus_localization.pl_pl.conf"
+       }
+       LanguageDefinition "{6B2D47EDCBEA6467}" {
+        Code "pt_br"
+        StringTableRuntime "{6B7E4073DBEC67A5}Language/CasualtyInspectPlus_localization.pt_br.conf"
+       }
+       LanguageDefinition "{6BAF0062E4117DD5}" {
+        Code "ru_ru"
+        StringTableRuntime "{6B2425CF61F6D510}Language/CasualtyInspectPlus_localization.ru_ru.conf"
+       }
+       LanguageDefinition "{6B9C6BBB69A58DF4}" {
+        Code "uk_ua"
+        StringTableRuntime "{6B4DC7ED445D5B5D}Language/CasualtyInspectPlus_localization.uk_ua.conf"
+       }
+       LanguageDefinition "{6BCEC51B565EA43F}" {
+        Code "zh_cn"
+        StringTableRuntime "{6BD97B6094FA093D}Language/CasualtyInspectPlus_localization.zh_cn.conf"
+       }
+      }
+     }
+    }
+   }
+  }
+  GameProjectConfig XBOX_ONE {
+  }
+  GameProjectConfig XBOX_SERIES {
+  }
+  GameProjectConfig PS4 {
+  }
+  GameProjectConfig PS5 {
+  }
+  GameProjectConfig HEADLESS {
+  }
+ }
+}
