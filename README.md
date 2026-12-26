@@ -1,5 +1,7 @@
 # Casualty Inspect Plus (ACE Medical)
 
+![Casualty Inspect Plus: improved "Inspect casualty" window](.github/preview.jpg)
+
 Adds missing information to the "Inspect casualty" window of ACE Medical for Arma Reforger.
 Standalone addon. It does not modify any ACE files.
 
